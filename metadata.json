@@ -1,0 +1,5 @@
+{
+  "name": "FluxTrans - AI PDF Translator",
+  "description": "A minimalist, high-performance English-to-Chinese PDF translator inspired by PDFMathTranslate, featuring split-screen comparison and AI-powered analysis.",
+  "requestFramePermissions": []
+}
